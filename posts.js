@@ -18,14 +18,14 @@ media: {
   src: "https://www.youtube.com/embed/D3oXil5uXFI"
 },
 
-    text: `These critters are up to no good!! 👁️⃤𖤐.ᐟ.ᐟ
+intro: "These critters are up to no good!! 👁️⃤𖤐.ᐟ.ᐟ",
 
-"The Ritual" by me
+credit: '"The Ritual" by me',
 
-- animated stills: 35mm film soaked in laundry detergent, soap, soda, salt
-- feat. my voice singing/chanting, giggling, coughing, whispering
-- SFX recorded by me
-- one layer of whispering soundtrack from Soundly`
-  }
-];
+details: [
+  "animated stills: 35mm film soaked in laundry detergent, soap, soda, salt",
+  "feat. my voice singing/chanting, giggling, coughing, whispering",
+  "SFX recorded by me",
+  "one layer of whispering soundtrack from Soundly"
+]
 
