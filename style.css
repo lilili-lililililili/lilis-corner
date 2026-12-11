@@ -213,10 +213,13 @@ body {
   color: var(--muted);
 }
 
-/* Make YouTube videos larger */
+/* YouTube video sizing */
 .entry iframe {
+  display: block;
   width: 100%;
-  height: 56.25vw;
-  max-height: 720px;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 15px auto;
   border-radius: 8px;
 }
