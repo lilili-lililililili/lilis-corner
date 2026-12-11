@@ -27,5 +27,7 @@ details: [
   "feat. my voice singing/chanting, giggling, coughing, whispering",
   "SFX recorded by me",
   "one layer of whispering soundtrack from Soundly"
-]
+      ]
+  }
+];
 
