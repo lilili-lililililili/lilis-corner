@@ -39,15 +39,15 @@ body {
 /* 3. HEADER */
 
 .site-header {
-  text-align: center;
+  text-align: left;
   padding: 45px 20px 35px;
   background: rgba(255, 250, 245, 0.92);
   border-bottom: 1px solid var(--border);
 }
 
 .site-title {
-  color: var(--dark-pink);
-  font-size: 38px;
+  color: var(--pink);
+  font-size: 40px;
   font-weight: normal;
   text-decoration: none;
   letter-spacing: 1px;
@@ -70,7 +70,7 @@ body {
 }
 
 .feed-heading {
-  text-align: center;
+  text-align: left;
   margin-bottom: 30px;
 }
 
@@ -83,7 +83,7 @@ body {
 
 .feed-heading h1 {
   margin: 5px 0;
-  font-size: 30px;
+  font-size: 20px;
   font-weight: normal;
 }
 
