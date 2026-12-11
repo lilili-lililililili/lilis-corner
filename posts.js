@@ -13,10 +13,10 @@ const posts = [
   {
     date: "DECEMBER 11, 2026",
 
-    media: {
-      type: "video",
-      src: "images/Final-Cut-02_The Ritual_black-frame_compressed-25mb.mp4"
-    },
+media: {
+  type: "embed",
+  src: "https://www.youtube.com/embed/D3oXil5uXFI"
+},
 
     text: `These critters are up to no good!! 👁️⃤𖤐.ᐟ.ᐟ
 
