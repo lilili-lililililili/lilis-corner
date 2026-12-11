@@ -37,15 +37,9 @@ function makeMedia(media) {
 function renderPosts() {
   feed.innerHTML = posts.map(post => `
     <article class="entry">
-
-      <div class="entry-date">
-        ${post.date || ""}
-      </div>
-
+      <div class="entry-date">${post.date || ""}</div>
       ${makeMedia(post.media)}
-
       ${post.text ? `<p class="entry-description">${post.text}</p>` : ""}
-
     </article>
   `).join("");
 }
