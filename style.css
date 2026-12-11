@@ -71,18 +71,16 @@ body {
 }
 
 .feed-heading {
-  text-align: left !important;
+  text-align: left;
   margin-bottom: 30px;
-  display: block;
   width: 100%;
 }
 
 .feed-heading h1 {
-  text-align: left !important;
-  display: block;
-  width: 100%;
-  margin-left: 0;
-  margin-right: 0;
+  margin: 5px 0;
+  font-size: 20px;
+  font-weight: normal;
+  text-align: left;
 }
 
 /* 5. JOURNAL FEED */
