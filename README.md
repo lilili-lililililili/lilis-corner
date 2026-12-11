@@ -1,4 +1,4 @@
-# Lili's Coner
+# Lili's Corner
 
 A tiny pastel scrapbook-style art journal. It is a static website made with HTML, CSS and JavaScript.
 
