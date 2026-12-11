@@ -6,7 +6,7 @@
 /* 1. COLOURS */
 
 :root {
-  --pink: #e9b9c8;
+  --pink: #e88eed;
   --dark-pink: #b8758e;
   --lavender: #e8e1f0;
   --cream: #fffaf5;
@@ -54,9 +54,9 @@ body {
 }
 
 .tagline {
-  margin: 5px 0 0;
+  margin: 10px 0 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 16px;
   font-style: italic;
 }
 
@@ -66,7 +66,7 @@ body {
   width: 100%;
   max-width: 760px;
   margin: 0 auto;
-  padding: 35px 20px 60px;
+  padding: 5px 20px 60px;
 }
 
 .feed-heading {
