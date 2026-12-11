@@ -72,15 +72,16 @@ body {
 
 .feed-heading {
   text-align: left;
-  margin-bottom: 30px;
+  margin: 0 0 30px 0;
   width: 100%;
 }
 
 .feed-heading h1 {
+  text-align: left;
   margin: 5px 0;
+  padding: 0;
   font-size: 20px;
   font-weight: normal;
-  text-align: left;
 }
 
 /* 5. JOURNAL FEED */
