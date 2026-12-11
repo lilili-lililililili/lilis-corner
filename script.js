@@ -39,7 +39,15 @@ function renderPosts() {
     <article class="entry">
       <div class="entry-date">${post.date || ""}</div>
       ${makeMedia(post.media)}
-      ${post.text ? `<p class="entry-description">${post.text}</p>` : ""}
+      ${post.intro ? `<p class="entry-intro"><strong>${post.intro}</strong></p>` : ""}
+
+${post.credit ? `<p class="entry-credit"><em>${post.credit}</em></p>` : ""}
+
+${post.details ? `
+  <ul class="entry-details">
+    ${post.details.map(item => `<li>${item}</li>`).join("")}
+  </ul>
+` : ""}
     </article>
   `).join("");
 }
