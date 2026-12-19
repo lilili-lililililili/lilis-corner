@@ -195,7 +195,7 @@ body {
 /* Videos inside posts */
 
 .entry video,
-.entry iframe {
+.entry-media iframe {
   display: block;
   width: 100%;
   max-width: 100%;
@@ -307,7 +307,7 @@ body {
 }
 
 /* YouTube video sizing */
-.entry iframe {
+.entry-media iframe {
   display: block;
   width: 100%;
   max-width: 800px;
