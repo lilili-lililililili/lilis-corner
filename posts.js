@@ -32,7 +32,7 @@ details: [
   {
     date: "DECEMBER 18, 2026",
     title: "Contemplating how to make an image – then I discovered the symmetry tool", 
-    song: "♫ Out Getting Ribs – Feeling Blew", 
+    song: "Out Getting Ribs – Feeling Blew", 
 
     mediaItems: [
       {
@@ -45,7 +45,7 @@ details: [
         type: "embed",
         src: "https://www.youtube.com/embed/4NhmqfofFP4",
         aspectRatio: "1 / 1",
-        caption: "I scrolled through my saved IG reels and saw someone using the symmetry tool in Photoshop, so I gave it a try and it was so fun! Made this guy, and when I was playing with the hue slider I loved how it shiften colors so I decided to bring it into After Effects and animate it exaclty how I was playing with the sliders.
+        caption: "I scrolled through my saved IG reels and saw someone using the symmetry tool in Photoshop, so I gave it a try and it was so fun! Made this guy, and when I was playing with the hue slider I loved how it shifted colors, so I decided to bring it into After Effects and animate it exactly how I was playing with the sliders."
       },
       {
         type: "embed",
@@ -78,7 +78,7 @@ details: [
       }
     ],
 
-    text: "So, while at first I struggled to bring forth an image on a blank canvas, once I discovered a fun tool that almost has a mind of its own, I found it much easier to create. For me personally I think I do my best when I'm working realtionally with something, responding, reacting, enhancing to something that already exists. With a blank page there's so much pressure to produce A Thing and the question becomes what is worth producing? What should I make exist? but when you are playing with something just to see where it goes, then Something Emerges. I wish I had screenrecordings of the first 2 drawings (the green wizard tree man and the blue face) bc that's when I was first discovering the symmetry tool and just following the lines as they were being produced. But yeah, fun stuff."
+    text: "So, while at first I struggled to bring forth an image on a blank canvas, once I discovered a fun tool that almost has a mind of its own, I found it much easier to create. For me personally I think I do my best when I'm working realtionally with something, responding, reacting, enhancing to something that already exists. With a blank page there's so much pressure to produce A Thing and the question becomes what is worth producing? What should I make exist? but when you are playing with something just to see where it goes, then Something Emerges. I wish I had screenrecordings of the first 2 drawings (the green wizard tree man and the blue face) bc that's when I was first discovering the symmetry tool and just following the lines as they were being produced. But yeah, fun stuff.",
     intro: ""
   }
 ];
