@@ -39,6 +39,7 @@ function makeMedia(media) {
   return "";
 }
 
+
 function makeCarousel(items, postIndex) {
   const carouselId = `carousel-${postIndex}`;
 
@@ -47,6 +48,13 @@ function makeCarousel(items, postIndex) {
          data-slide="${index}"
          style="aspect-ratio: ${item.aspectRatio || "1 / 1"}">
       ${makeMedia(item)}
+    </div>
+  `).join("");
+
+  const captions = items.map((item, index) => `
+    <div class="carousel-caption ${index === 0 ? "active" : ""}"
+         data-caption="${index}">
+      ${item.caption || ""}
     </div>
   `).join("");
 
@@ -63,6 +71,8 @@ function makeCarousel(items, postIndex) {
       <div class="carousel-window">
         ${slides}
       </div>
+
+      ${captions}
 
       <div class="carousel-controls">
         <button class="carousel-arrow" data-direction="-1" aria-label="Previous slide">‹</button>
