@@ -110,10 +110,31 @@ ${post.song ? `<div class="entry-song">♫ ${post.song}</div>` : ""}
         : makeMedia(post.media)}
 
       ${makeDescription(post)}
+
+      ${makeComments(post)}
     </article>
   `).join("");
 
   setupCarousels();
+}
+
+function makeComments(post) {
+  const postId = [post.date, post.title]
+    .filter(Boolean)
+    .join("-")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+  return `
+    <div class="comments-section">
+      <div class="comments-heading">♡ comments ♡</div>
+      <div
+        class="fastcomments-widget"
+        data-url-id="lilis-corner-${postId}">
+      </div>
+    </div>
+  `;
 }
 
 function setupCarousels() {
@@ -168,4 +189,15 @@ function setupCarousels() {
   });
 }
 
+function setupFastComments() {
+  document.querySelectorAll(".fastcomments-widget").forEach(widget => {
+    FastCommentsUI(widget, {
+      tenantId: "_e-mLAIkyCvB",
+      urlId: widget.dataset.urlId,
+      url: window.location.href
+    });
+  });
+}
+
 renderPosts();
+setupFastComments();
