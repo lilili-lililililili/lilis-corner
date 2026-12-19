@@ -87,7 +87,7 @@ function makeDescription(post) {
 }
 
 function renderPosts() {
-  feed.innerHTML = posts.map((post, index) => `
+  feed.innerHTML = [...posts].reverse().map((post, index) => `
     <article class="entry">
       <div class="entry-date">${post.date || ""}</div>
 
