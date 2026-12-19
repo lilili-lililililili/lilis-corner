@@ -441,3 +441,19 @@ body {
 .carousel-caption.active {
   display: block;
 }
+
+/* COMMENTS SECTION */
+
+.comments-section {
+  margin-top: 25px;
+  padding: 20px 0 5px;
+  border-top: 1px dashed #eadce5;
+}
+
+.comments-heading {
+  margin-bottom: 15px;
+  color: #b8758e;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  text-align: left;
+}
