@@ -12,6 +12,7 @@
 const posts = [
   {
     date: "DECEMBER 11, 2026",
+    title: "The Ritual",
 
 media: {
   type: "embed",
@@ -19,8 +20,6 @@ media: {
 },
 
 intro: "These critters are up to no good!! 👁️⃤𖤐.ᐟ.ᐟ",
-
-credit: '"The Ritual" by me',
 
 details: [
   "animated stills: 35mm film soaked in laundry detergent, soap, soda, salt",
