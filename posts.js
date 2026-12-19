@@ -38,22 +38,26 @@ details: [
       {
         type: "image",
         src: "images/fuzzy-Star-copy.jpg",
-        aspectRatio: "1 / 1"
+        aspectRatio: "1 / 1",
+        caption: "I wanted to doodle, but when I was confronted with a blank page I had no idea what to do. So this is what I produced."
       },
       {
         type: "embed",
         src: "https://www.youtube.com/embed/4NhmqfofFP4",
-        aspectRatio: "1 / 1"
+        aspectRatio: "1 / 1",
+        caption: "I scrolled through my saved IG reels and saw someone using the symmetry tool in Photoshop, so I gave it a try and it was so fun! Made this guy, and when I was playing with the hue slider I loved how it shiften colors so I decided to bring it into After Effects and animate it exaclty how I was playing with the sliders.
       },
       {
         type: "embed",
         src: "https://www.youtube.com/embed/Hn6Izd8eszA",
-        aspectRatio: "1 / 1"
+        aspectRatio: "1 / 1",
+        caption: "Another animated symmetry drawing"
       },
       {
         type: "image",
         src: "images/purple-grief.jpg",
-        aspectRatio: "1 / 1"
+        aspectRatio: "1 / 1",
+        caption: "I played around with different symmetry tools. There was a cool spiral one that I used to produce the greyish scribbles in the background. You can see the video of my process in the next slide"
       },
       {
         type: "embed",
@@ -63,15 +67,18 @@ details: [
       {
         type: "image",
         src: "images/blue-radial.jpg",
-        aspectRatio: "1 / 1"
+        aspectRatio: "1 / 1",
+        caption: "Playing with the circle and triangle(?) symmetry tool. I really like how this drawing came out. I like adding the little airbrush dots in the background, kinda looks like anime eyes."
       },
       {
         type: "embed",
         src: "https://www.youtube.com/embed/yklypExkn_I",
-        aspectRatio: "16 / 9"
+        aspectRatio: "16 / 9",
+        caption: "Screenrecording of me making previous image"
       }
     ],
 
+    text: "So, while at first I struggled to bring forth an image on a blank canvas, once I discovered a fun tool that almost has a mind of its own, I found it much easier to create. For me personally I think I do my best when I'm working realtionally with something, responding, reacting, enhancing to something that already exists. With a blank page there's so much pressure to produce A Thing and the question becomes what is worth producing? What should I make exist? but when you are playing with something just to see where it goes, then Something Emerges. I wish I had screenrecordings of the first 2 drawings (the green wizard tree man and the blue face) bc that's when I was first discovering the symmetry tool and just following the lines as they were being produced. But yeah, fun stuff."
     intro: ""
   }
 ];
