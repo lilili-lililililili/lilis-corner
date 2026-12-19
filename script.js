@@ -120,6 +120,7 @@ function setupCarousels() {
   document.querySelectorAll(".carousel").forEach(carousel => {
     const slides = carousel.querySelectorAll(".carousel-slide");
     const dots = carousel.querySelectorAll(".carousel-dot");
+    const captions = carousel.querySelectorAll(".carousel-caption");
     const windowArea = carousel.querySelector(".carousel-window");
     let current = 0;
 
@@ -133,6 +134,9 @@ function setupCarousels() {
       dots.forEach((dot, i) => {
         dot.classList.toggle("active", i === current);
       });
+      captions.forEach((caption, i) => {
+  caption.classList.toggle("active", i === current);
+});
     }
 
     carousel.querySelectorAll(".carousel-arrow").forEach(button => {
