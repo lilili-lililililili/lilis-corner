@@ -80,7 +80,7 @@ body {
 
 .social-note {
   position: relative;
-  width: 200px;
+  width: 215px;
   flex-shrink: 0;
   padding: 18px 20px;
   background: #fff3bd;
@@ -142,7 +142,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 14px;
-  max-width: 1040px;
+  max-width: 1060px;
   margin: 0 auto;
 }
 
