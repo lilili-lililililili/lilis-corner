@@ -39,48 +39,100 @@ body {
 /* 3. HEADER */
 
 .site-header {
-  text-align: left;
-  padding: 45px 20px 35px;
+  padding: 38px 24px 30px;
   background: rgba(255, 250, 245, 0.92);
   border-bottom: 1px solid var(--border);
 }
 
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 45px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.header-text {
+  flex: 1;
+  min-width: 0;
+}
+
 .site-title {
+  display: block;
   color: var(--pink);
-  font-size: 40px;
+  font-size: clamp(27px, 3.5vw, 40px);
   font-weight: normal;
   text-decoration: none;
   letter-spacing: 1px;
+  line-height: 1.35;
 }
 
 .tagline {
-  margin: 5px 0 0;
-  padding-left: 35px;
+  margin: 8px 0 0;
+  padding-left: 0;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 15px;
   font-style: italic;
+}
+
+/* LITTLE SOCIAL STICKY NOTE */
+
+.social-note {
+  position: relative;
+  width: 190px;
+  flex-shrink: 0;
+  padding: 18px 20px;
+  background: #fff3bd;
+  color: #665b55;
+  border: 1px solid #eadfae;
+  box-shadow: 2px 4px 9px rgba(80, 60, 60, 0.12);
+  transform: rotate(2deg);
+  text-align: left;
+}
+
+.note-title {
+  margin: 0 0 10px;
+  padding-bottom: 7px;
+  border-bottom: 1px dashed #d9c994;
+  font-size: 13px;
+  color: #a17d83;
+  text-align: center;
+}
+
+.social-note a {
+  display: block;
+  margin: 7px 0;
+  color: #78636a;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.social-note a:hover {
+  color: var(--pink);
+  text-decoration: underline;
 }
 
 /* 4. MAIN CONTENT */
 
 .page {
   width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 5px 20px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 24px 60px;
 }
 
 .feed-heading {
-  text-align: left;
-  margin: 0 0 30px 0;
+  text-align: center;
+  margin: 0 0 28px;
   width: 100%;
 }
 
 .feed-heading h1 {
-  text-align: left;
+  text-align: center;
   margin: 5px 0;
   padding: 0;
-  font-size: 22px;
+  font-size: 20px;
   font-weight: normal;
 }
 
@@ -90,6 +142,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 14px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
 /* Each individual journal post */
@@ -171,16 +225,55 @@ body {
 /* 7. SMALL SCREENS */
 
 @media (max-width: 600px) {
+
+  .site-header {
+    padding: 28px 18px 25px;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .header-text {
+    width: 100%;
+    text-align: center;
+  }
+
   .site-title {
-    font-size: 31px;
+    font-size: 29px;
+  }
+
+  .tagline {
+    font-size: 13px;
+    padding: 0;
+  }
+
+  .social-note {
+    width: 190px;
+    margin: 0 auto;
+    transform: rotate(1deg);
   }
 
   .page {
-    padding: 25px 12px 40px;
+    padding: 22px 12px 40px;
+  }
+
+  .feed-heading {
+    margin-bottom: 22px;
+  }
+
+  .feed-heading h1 {
+    font-size: 17px;
   }
 
   .entry {
     padding: 17px;
+  }
+
+  .entry-title {
+    font-size: 19px;
   }
 }
 
@@ -347,71 +440,4 @@ body {
 
 .carousel-caption.active {
   display: block;
-}
-
-/* HEADER LAYOUT */
-
-.header-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 30px;
-  max-width: 1400px;
-  margin: 0 auto;
-}
-
-.header-text {
-  flex: 1;
-}
-
-/* LITTLE SOCIAL STICKY NOTE */
-
-.social-note {
-  position: relative;
-  width: 190px;
-  flex-shrink: 0;
-  padding: 18px 20px;
-  background: #fff3bd;
-  color: #665b55;
-  border: 1px solid #eadfae;
-  box-shadow: 2px 4px 9px rgba(80, 60, 60, 0.12);
-  transform: rotate(2deg);
-  text-align: left;
-}
-
-.note-title {
-  margin: 0 0 10px;
-  padding-bottom: 7px;
-  border-bottom: 1px dashed #d9c994;
-  font-size: 13px;
-  color: #a17d83;
-  text-align: center;
-}
-
-.social-note a {
-  display: block;
-  margin: 7px 0;
-  color: #78636a;
-  font-size: 14px;
-  text-decoration: none;
-}
-
-.social-note a:hover {
-  color: var(--pink);
-  text-decoration: underline;
-}
-
-/* MOBILE LAYOUT */
-
-@media (max-width: 600px) {
-  .header-inner {
-    flex-direction: column;
-    gap: 22px;
-  }
-
-  .social-note {
-    width: 190px;
-    margin-left: auto;
-    margin-right: 10px;
-  }
 }
