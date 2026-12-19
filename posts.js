@@ -31,6 +31,8 @@ details: [
   },
   {
     date: "DECEMBER 18, 2026",
+    title: "Contemplating how to make an image – then I discovered the symmetry tool", 
+    song: "♫ Out Getting Ribs – Feeling Blew", 
 
     mediaItems: [
       {
