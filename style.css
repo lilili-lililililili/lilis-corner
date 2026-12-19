@@ -310,3 +310,24 @@ body {
   }
 }
 
+/* Post title */
+
+.entry-title {
+  margin: 0 0 2px;
+  color: var(--dark-pink);
+  font-size: 21px;
+  font-weight: normal;
+  text-align: left;
+  line-height: 1.4;
+}
+
+/* Song recommendation */
+
+.entry-song {
+  margin: 0 0 15px;
+  color: var(--muted);
+  font-size: 12px;
+  font-style: italic;
+  text-align: left;
+  line-height: 1.5;
+}
