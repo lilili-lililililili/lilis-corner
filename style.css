@@ -331,3 +331,16 @@ body {
   text-align: left;
   line-height: 1.5;
 }
+
+.carousel-caption {
+  display: none;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.carousel-caption.active {
+  display: block;
+}
