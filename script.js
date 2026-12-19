@@ -91,6 +91,10 @@ function renderPosts() {
     <article class="entry">
       <div class="entry-date">${post.date || ""}</div>
 
+${post.title ? `<h3 class="entry-title">${post.title}</h3>` : ""}
+
+${post.song ? `<div class="entry-song">♫ ${post.song}</div>` : ""}
+
       ${post.mediaItems
         ? makeCarousel(post.mediaItems, index)
         : makeMedia(post.media)}
