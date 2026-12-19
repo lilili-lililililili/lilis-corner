@@ -7,8 +7,7 @@ function makeMedia(media) {
   if (media.type === "image") {
     return `
       <div class="entry-media">
-        <img src="${media.src}" alt="${media.alt || "Journal image"}" loading="lazy">
-        ${media.caption ? `<p class="caption">${media.caption}</p>` : ""}
+        <img src="${media.src}" alt="Journal image" loading="lazy">
       </div>
     `;
   }
@@ -26,7 +25,13 @@ function makeMedia(media) {
   if (media.type === "embed") {
     return `
       <div class="entry-media">
-        <iframe src="${media.src}" title="Embedded video" allowfullscreen></iframe>
+        <iframe
+          src="${media.src}"
+          title="Embedded video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
       </div>
     `;
   }
@@ -34,22 +39,115 @@ function makeMedia(media) {
   return "";
 }
 
+function makeCarousel(items, postIndex) {
+  const carouselId = `carousel-${postIndex}`;
+
+  const slides = items.map((item, index) => `
+    <div class="carousel-slide ${index === 0 ? "active" : ""}"
+         data-slide="${index}"
+         style="aspect-ratio: ${item.aspectRatio || "1 / 1"}">
+      ${makeMedia(item)}
+    </div>
+  `).join("");
+
+  const dots = items.map((item, index) => `
+    <button
+      class="carousel-dot ${index === 0 ? "active" : ""}"
+      data-go-to="${index}"
+      aria-label="Go to slide ${index + 1}">
+    </button>
+  `).join("");
+
+  return `
+    <div class="carousel" id="${carouselId}">
+      <div class="carousel-window">
+        ${slides}
+      </div>
+
+      <div class="carousel-controls">
+        <button class="carousel-arrow" data-direction="-1" aria-label="Previous slide">‹</button>
+        <div class="carousel-dots">${dots}</div>
+        <button class="carousel-arrow" data-direction="1" aria-label="Next slide">›</button>
+      </div>
+    </div>
+  `;
+}
+
+function makeDescription(post) {
+  return `
+    ${post.intro ? `<p class="entry-intro"><strong>${post.intro}</strong></p>` : ""}
+    ${post.credit ? `<p class="entry-credit"><em>${post.credit}</em></p>` : ""}
+    ${post.details ? `
+      <ul class="entry-details">
+        ${post.details.map(item => `<li>${item}</li>`).join("")}
+      </ul>
+    ` : ""}
+    ${post.text ? `<p class="entry-description">${post.text}</p>` : ""}
+  `;
+}
+
 function renderPosts() {
-  feed.innerHTML = posts.map(post => `
+  feed.innerHTML = posts.map((post, index) => `
     <article class="entry">
       <div class="entry-date">${post.date || ""}</div>
-      ${makeMedia(post.media)}
-      ${post.intro ? `<p class="entry-intro"><strong>${post.intro}</strong></p>` : ""}
 
-${post.credit ? `<p class="entry-credit"><em>${post.credit}</em></p>` : ""}
+      ${post.mediaItems
+        ? makeCarousel(post.mediaItems, index)
+        : makeMedia(post.media)}
 
-${post.details ? `
-  <ul class="entry-details">
-    ${post.details.map(item => `<li>${item}</li>`).join("")}
-  </ul>
-` : ""}
+      ${makeDescription(post)}
     </article>
   `).join("");
+
+  setupCarousels();
+}
+
+function setupCarousels() {
+  document.querySelectorAll(".carousel").forEach(carousel => {
+    const slides = carousel.querySelectorAll(".carousel-slide");
+    const dots = carousel.querySelectorAll(".carousel-dot");
+    const windowArea = carousel.querySelector(".carousel-window");
+    let current = 0;
+
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("active", i === current);
+      });
+
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === current);
+      });
+    }
+
+    carousel.querySelectorAll(".carousel-arrow").forEach(button => {
+      button.addEventListener("click", () => {
+        showSlide(current + Number(button.dataset.direction));
+      });
+    });
+
+    dots.forEach(dot => {
+      dot.addEventListener("click", () => {
+        showSlide(Number(dot.dataset.goTo));
+      });
+    });
+
+    let touchStartX = 0;
+
+    windowArea.addEventListener("touchstart", event => {
+      touchStartX = event.changedTouches[0].screenX;
+    }, { passive: true });
+
+    windowArea.addEventListener("touchend", event => {
+      const touchEndX = event.changedTouches[0].screenX;
+      const distance = touchEndX - touchStartX;
+
+      if (Math.abs(distance) > 50) {
+        showSlide(current + (distance < 0 ? 1 : -1));
+      }
+    }, { passive: true });
+  });
 }
 
 renderPosts();
