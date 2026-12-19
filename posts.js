@@ -28,6 +28,51 @@ details: [
   "SFX recorded by me",
   "one layer of whispering soundtrack from Soundly"
       ]
+ 
+  },
+  {
+    date: "DECEMBER 18, 2026",
+
+    mediaItems: [
+      {
+        type: "image",
+        src: "images/fuzzy-Star-copy.jpg",
+        aspectRatio: "1 / 1"
+      },
+      {
+        type: "embed",
+        src: "https://www.youtube.com/embed/4NhmqfofFP4",
+        aspectRatio: "1 / 1"
+      },
+      {
+        type: "embed",
+        src: "https://www.youtube.com/embed/Hn6Izd8eszA",
+        aspectRatio: "1 / 1"
+      },
+      {
+        type: "image",
+        src: "images/purple-grief.jpg",
+        aspectRatio: "1 / 1"
+      },
+      {
+        type: "embed",
+        src: "https://www.youtube.com/embed/J-_C1i9nfOA",
+        aspectRatio: "16 / 9"
+      },
+      {
+        type: "image",
+        src: "images/blue-radial.jpg",
+        aspectRatio: "1 / 1"
+      },
+      {
+        type: "embed",
+        src: "https://www.youtube.com/embed/yklypExkn_I",
+        aspectRatio: "16 / 9"
+      }
+    ],
+
+    intro: ""
   }
 ];
+
 
