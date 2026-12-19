@@ -31,7 +31,7 @@ details: [
   },
   {
     date: "DECEMBER 18, 2026",
-    title: "Contemplating how to make an image – then I discovered the symmetry tool", 
+    title: "Contemplating how to make an image ꔛ‬ then I discovered the symmetry tool", 
     song: "Out Getting Ribs – Feeling Blew", 
 
     mediaItems: [
@@ -39,7 +39,7 @@ details: [
         type: "image",
         src: "images/fuzzy-Star-copy.jpg",
         aspectRatio: "1 / 1",
-        caption: "I wanted to doodle, but when I was confronted with a blank page I had no idea what to do. So this is what I produced."
+        caption: "I wanted to doodle, but when I was confronted with a blank page I had no idea what to do. So this is what I produced. Also the reason why I compare it to video is bc I'm a video editor so that's like my main thing."
       },
       {
         type: "embed",
@@ -78,7 +78,7 @@ details: [
       }
     ],
 
-    text: "So, while at first I struggled to bring forth an image on a blank canvas, once I discovered a fun tool that almost has a mind of its own, I found it much easier to create. For me personally I think I do my best when I'm working realtionally with something, responding, reacting, enhancing to something that already exists. With a blank page there's so much pressure to produce A Thing and the question becomes what is worth producing? What should I make exist? but when you are playing with something just to see where it goes, then Something Emerges. I wish I had screenrecordings of the first 2 drawings (the green wizard tree man and the blue face) bc that's when I was first discovering the symmetry tool and just following the lines as they were being produced. But yeah, fun stuff.",
+    text: "So, while at first I struggled to bring forth an image on a blank canvas, once I discovered a fun tool that almost has a mind of its own, I found it much easier to create. For me personally I think I do my best when I'm working relationally with something, responding to, reacting to, or enhancing something that already exists. With a blank page there's so much pressure to produce A Thing and the question becomes what is worth producing? What should I make exist? But when you are playing with something just to see where it goes, then Something Emerges. I wish I had screen recordings of the first 2 drawings (the green wizard tree man and the blue face) bc that's when I was first discovering the symmetry tool and you could see the process of me following the emerging lines. But yeah, fun stuff.",
     intro: ""
   }
 ];
