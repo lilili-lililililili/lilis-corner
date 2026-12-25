@@ -51,12 +51,16 @@ function makeCarousel(items, postIndex) {
     </div>
   `).join("");
 
-  const captions = items.map((item, index) => `
-    <div class="carousel-caption ${index === 0 ? "active" : ""}"
-         data-caption="${index}">
-      ${item.caption || ""}
-    </div>
-  `).join("");
+ const captions = items.map((item, index) => {
+    if (!item.caption) return "";
+
+    return `
+      <div class="carousel-caption ${index === 0 ? "active" : ""}"
+           data-caption="${index}">
+        ${item.caption}
+      </div>
+    `;
+  }).join("");
 
   const dots = items.map((item, index) => `
     <button
@@ -155,8 +159,11 @@ function setupCarousels() {
       dots.forEach((dot, i) => {
         dot.classList.toggle("active", i === current);
       });
-      captions.forEach((caption, i) => {
-  caption.classList.toggle("active", i === current);
+      captions.forEach(caption => {
+  caption.classList.toggle(
+    "active",
+    Number(caption.dataset.caption) === current
+  );
 });
     }
 
