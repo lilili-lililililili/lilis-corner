@@ -127,27 +127,19 @@ body {
   text-align: center;
   margin: -28px 0 24px;
   padding: 12px 0;
-  background: rgba(255, 250, 245, 0.92);
+  background: transparent;
   border: none;
 }
 
-.feed-heading::before,
 .feed-heading::after {
   content: "";
   position: absolute;
   left: 50%;
+  bottom: 0;
   width: 100vw;
   transform: translateX(-50%);
   border-top: 2px solid #e8cbdc;
   pointer-events: none;
-}
-
-.feed-heading::before {
-  top: 0;
-}
-
-.feed-heading::after {
-  bottom: 0;
 }
 
 .feed-heading h1 {
