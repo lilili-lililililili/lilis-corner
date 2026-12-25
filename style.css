@@ -167,9 +167,14 @@ body {
   transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
+.entry {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
 .entry:hover {
-  border-color: #e8cbdc;
-  box-shadow: 0 4px 14px rgba(184, 117, 142, 0.10);
+  transform: translateY(-3px);
+  border-color: #d9a9c0;
+  box-shadow: 0 6px 20px rgba(184, 117, 142, 0.18);
 }
 
 /* Post headings */
