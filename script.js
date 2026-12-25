@@ -122,6 +122,7 @@ ${post.song ? `<div class="entry-song">♫ ${post.song}</div>` : ""}
   setupCarousels();
 }
 
+
 function makeComments(post) {
   const postId = [post.date, post.title]
     .filter(Boolean)
@@ -132,14 +133,20 @@ function makeComments(post) {
 
   return `
     <div class="comments-section">
-      <div class="comments-heading">♡ comments ♡</div>
-      <div
-        class="fastcomments-widget"
-        data-url-id="lilis-corner-${postId}">
+      <button class="comments-toggle" type="button" aria-expanded="false">
+        ♡ comments ♡ <span>＋</span>
+      </button>
+
+      <div class="comments-content" hidden>
+        <div
+          class="fastcomments-widget"
+          data-url-id="lilis-corner-${postId}">
+        </div>
       </div>
     </div>
   `;
 }
+
 
 function setupCarousels() {
   document.querySelectorAll(".carousel").forEach(carousel => {
@@ -196,12 +203,31 @@ function setupCarousels() {
   });
 }
 
+
 function setupFastComments() {
-  document.querySelectorAll(".fastcomments-widget").forEach(widget => {
-    FastCommentsUI(widget, {
-      tenantId: "_e-mLAIkyCvB",
-      urlId: widget.dataset.urlId,
-      url: window.location.href
+  document.querySelectorAll(".comments-section").forEach(section => {
+    const toggle = section.querySelector(".comments-toggle");
+    const content = section.querySelector(".comments-content");
+    const widget = section.querySelector(".fastcomments-widget");
+    const symbol = toggle.querySelector("span");
+
+    toggle.addEventListener("click", () => {
+      const isOpening = content.hidden;
+
+      content.hidden = !isOpening;
+      toggle.setAttribute("aria-expanded", isOpening);
+      symbol.textContent = isOpening ? "－" : "＋";
+
+      // Only load FastComments the first time it's opened
+      if (isOpening && !widget.dataset.initialized) {
+        widget.dataset.initialized = "true";
+
+        FastCommentsUI(widget, {
+          tenantId: "_e-mLAIkyCvB",
+          urlId: widget.dataset.urlId,
+          url: window.location.href
+        });
+      }
     });
   });
 }
