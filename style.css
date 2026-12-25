@@ -286,8 +286,13 @@ body {
   }
 
   .feed-heading h1 {
-    font-size: 17px;
-  }
+  gap: 10px;
+}
+
+.feed-heading h1::before,
+.feed-heading h1::after {
+  width: 35px;
+}
 
   .entry {
     padding: 17px;
