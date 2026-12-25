@@ -474,3 +474,17 @@ body {
   font-size: 16px;
   text-align: left;
 }
+
+/* BACK TO TOP */
+
+.back-to-top {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--dark-pink);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.back-to-top:hover {
+  text-decoration: underline;
+}
