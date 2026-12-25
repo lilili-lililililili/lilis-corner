@@ -80,6 +80,52 @@ details: [
 
     text: "So, while at first I struggled to bring forth an image on a blank canvas, once I discovered a fun tool that almost has a mind of its own, I found it much easier to create. For me personally I think I do my best when I'm working relationally with something, responding to, reacting to, or enhancing something that already exists. With a blank page there's so much pressure to produce A Thing and the question becomes what is worth producing? What should I make exist? But when you are playing with something just to see where it goes, then Something Emerges. I wish I had screen recordings of the first 2 drawings (the green wizard tree man and the blue face) bc that's when I was first discovering the symmetry tool and you could see the process of me following the emerging lines. But yeah, fun stuff.",
     intro: ""
+  },
+    {
+    date: "DECEMBER 24, 2026",
+    title: "Things I Made With Bryce", 
+    song: "aquatic chrome dreams – Aero Audio", 
+
+    mediaItems: [
+      {
+        type: "image",
+        src: "images/bryce-entry-12.24.26/Bryce 01_11.25.26.jpeg",
+        aspectRatio: "320 / 221",
+      },
+      {
+        type: "image",
+        src: "images/bryce-entry-12.24.26/Bryce 03_11.25.26.jpeg",
+        aspectRatio: "320 / 221",
+      },
+      {
+        type: "image",
+        src: "images/bryce-entry-12.24.26/Bryce 02_11.25.26.jpeg",
+        aspectRatio: "320 / 221",
+      },
+      {
+        type: "image",
+        src: "images/bryce-entry-12.24.26/bryce 01.jpeg",
+        aspectRatio: "320 / 221",
+      },
+      {
+        type: "image",
+        src: "images/bryce-entry-12.24.26/bryce 02.jpeg",
+        aspectRatio: "320 / 221",
+      },
+      {
+        type: "image",
+        src: "images/bryce-entry-12.24.26/bryce 03.jpeg",
+        aspectRatio: "320 / 221",
+      },
+      {
+        type: "image",
+        src: "images/bryce-entry-12.24.26/bryce04.jpeg",
+        aspectRatio: "320 / 221",
+      },
+    ],
+
+    intro: "The first 3 images I made on my own at home, the following 4 images I made at the Bryce 3D Workshop at Tiat Place (the intersection of art and technology) in San Francisco.",
+    text: "Bryce is a 30 year old 3D modeling software released in 1994 that is user friendly. I brought my laptop to the workshop adn learned how to use the Bryce simulator. One thing me and everyone else loved was how user friendly it is. Like nowadays if you want to learn 3D you gotta watch a bunch of After Effects turotials (which is soemthing I def want to do, but yeah has a learning curve for sure). I was locked in at the workshop sitting on the ground with my back hunched like a shrimp at my laptop. It was super fun, and now I get to play with it at home too. Here's the link to the simulator if anyone is interested: https://bryce.britt.sh/ ",
   }
 ];
 
