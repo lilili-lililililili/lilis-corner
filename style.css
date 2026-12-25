@@ -158,6 +158,15 @@ body {
   box-shadow: 0 2px 8px rgba(100, 70, 90, 0.04);
 }
 
+.entry {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.entry:hover {
+  border-color: #e8cbdc;
+  box-shadow: 0 4px 14px rgba(184, 117, 142, 0.10);
+}
+
 /* Post headings */
 
 .entry-content h3 {
@@ -178,8 +187,9 @@ body {
 
 .entry-date,
 .entry-category {
-  color: var(--muted);
-  font-size: 12px;
+  color: var(--dark-pink);
+  font-size: 11px;
+  letter-spacing: 1.5px;
 }
 
 /* Images inside posts */
@@ -418,8 +428,10 @@ body {
 
 .entry-song {
   margin: 0 0 15px;
+  margin-bottom: 18px;
   color: var(--muted);
   font-size: 12px;
+  opacity: 0.8;
   font-style: italic;
   text-align: left;
   line-height: 1.5;
@@ -445,9 +457,14 @@ body {
 /* COMMENTS SECTION */
 
 .comments-section {
-  margin-top: 25px;
-  padding: 20px 0 5px;
+  margin-top: 15px;
+  padding: 12px 0 0;
   border-top: 1px dashed #eadce5;
+}
+
+.comments-heading {
+  margin-bottom: 8px;
+  font-size: 14px;
 }
 
 .comments-heading {
