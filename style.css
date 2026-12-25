@@ -123,13 +123,31 @@ body {
 }
 
 .feed-heading {
+  position: relative;
   text-align: center;
-  margin: -28px -24px 24px;
-  padding: 12px 24px;
-  width: calc(100% + 48px);
+  margin: -28px 0 24px;
+  padding: 12px 0;
   background: rgba(255, 250, 245, 0.92);
-  border-bottom: 2px solid #e8cbdc;
-  border-top: none;
+  border: none;
+}
+
+.feed-heading::before,
+.feed-heading::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  border-top: 2px solid #e8cbdc;
+  pointer-events: none;
+}
+
+.feed-heading::before {
+  top: 0;
+}
+
+.feed-heading::after {
+  bottom: 0;
 }
 
 .feed-heading h1 {
@@ -281,9 +299,8 @@ body {
   }
 
   .feed-heading {
-  margin: -22px -12px 20px;
-  padding: 10px 12px;
-  width: calc(100% + 24px);
+  margin: -22px 0 20px;
+  padding: 10px 0;
 }
 
   .feed-heading h1 {
