@@ -127,6 +127,27 @@ details: [
     intro: "The first 3 images I made on my own at home on 11/25/26, the following 4 images I made at the Bryce 3D Workshop at Tiat Place (the intersection of art and technology) in San Francisco on 11/22/26.",
     text: "Bryce is a 30 year old 3D modeling software released in 1994. I brought my laptop to the workshop and learned how to use the Bryce simulator. One thing me and everyone else loved was how user friendly it is. Like nowadays if you want to learn 3D you gotta watch a bunch of After Effects turotials (which is soemthing I def want to do, but yeah has a learning curve for sure). I was locked in at the workshop sitting on the ground with my back hunched like a shrimp at my laptop. It was super fun, and now I get to play with it at home too. Here's the link to the simulator if anyone is interested: https://bryce.britt.sh/ ",
   }
+  {
+    date: "DECEMBER 27, 2026",
+    title: "Loki inabox PNG", 
+    song: "VOL 8 ITEM 126 – Homeshake", 
+
+    mediaItems: [
+      {
+        type: "image",
+        src: "images/loki-thumbnail/loki box.png",
+        aspectRatio: "1796 / 1713",
+      },
+      {
+        type: "image",
+        src: "images/loki-thumbnail/loki-screenshot.png",
+        aspectRatio: "1572 / 971",
+      },
+    ],
+
+    text: "I made this lil PNG of my cat Loki in a box to use as a thumbnail for one of my computer folders hehe",
+    intro: ""
+  }
 ];
 
 
