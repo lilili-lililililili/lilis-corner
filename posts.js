@@ -145,7 +145,7 @@ details: [
       },
     ],
 
-    text: "I made this lil PNG of my cat Loki in a box to use as a thumbnail for one of my computer folders hehe",
+    text: "I made this lil PNG of my cat Loki in a box to use as a thumbnail for one of my computer folders hehe (pixelated effect is intentional)",
     intro: ""
   }
 ];
