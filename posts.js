@@ -147,7 +147,58 @@ details: [
 
     text: "I made this lil PNG of my cat Loki in a box to use as a thumbnail for one of my computer folders hehe (pixelated effect is intentional)",
     intro: ""
-  }
+  },
+  {
+    date: "DECEMBER 28, 2026",
+    title: "Christmas Cyanotypes – autumn leaves", 
+    song: "Behind Glass – A.G. Cook", 
+
+    mediaItems: [
+  {
+        type: "image",
+        src: "images/christmas cyanotype 12.24.26/EPSON002.JPG",
+        aspectRatio: "1642 / 1151",
+      },
+      {
+        type: "image",
+        src: "images/christmas cyanotype 12.24.26/EPSON001.JPG",
+        aspectRatio: "1642 / 1151",
+      },
+      {
+        type: "image",
+        src: "images/christmas cyanotype 12.24.26/EPSON003.JPG",
+        aspectRatio: "1151 / 1642",
+      },
+      {
+        type: "embed",
+        src: "https://youtu.be/zUIJte9lhwY",
+        aspectRatio: "16 / 9",
+      },
+      {
+        type: "image",
+        src: "images/christmas cyanotype 12.24.26/IMG_6004.jpeg",
+        aspectRatio: "4 / 3",
+      },
+      {
+        type: "image",
+        src: "images/christmas cyanotype 12.24.26/IMG_6011.jpeg",
+        aspectRatio: "4 / 3",
+      },
+       {
+        type: "image",
+        src: "images/christmas cyanotype 12.24.26/IMG_6012.jpeg",
+        aspectRatio: "4 / 3",
+      },
+       {
+        type: "image",
+        src: "images/christmas cyanotype 12.24.26/IMG_6019.jpeg",
+        aspectRatio: "4 / 3",
+      },
+    ],
+
+    text: "Scans of my cyanotypes, a vid of kitties watching over me making them, and bts of me packaging them as Christmas gifts (along with my b&w 35mm darkroom prints).",
+    intro: ""
+  }  
 ];
 
 
