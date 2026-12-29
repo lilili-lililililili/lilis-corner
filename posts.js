@@ -166,7 +166,7 @@ details: [
       },
       {
         type: "image",
-        src: "images/christmas cyanotype 12.24.26/EPSON003.JPG",
+        src: "images/christmas cyanotype 12.24.26/EPSON003.jpg",
         aspectRatio: "1151 / 1642",
       },
       {
