@@ -171,7 +171,7 @@ details: [
       },
       {
         type: "embed",
-        src: "https://youtu.be/zUIJte9lhwY",
+        src: "https://youtu.be/zUIJte9lhwY?si=gYRLlaOoKs2iEXFd",
         aspectRatio: "16 / 9",
       },
       {
