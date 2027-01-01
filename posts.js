@@ -198,7 +198,28 @@ details: [
 
     text: "Scans of my cyanotypes, a vid of kitties watching over me making them, and bts of me packaging them as Christmas gifts (along with my b&w 35mm darkroom prints).",
     intro: ""
-  }  
+  },
+  {
+    date: "December 31, 2026",
+    title: "A visual representation of a function of my energy",
+    song: "Home At Last – Homeshake",
+
+    mediaItems: [
+  {
+    type: "image",
+    src: "images/brighter-function-image.jpg",
+    aspectRatio: "1 / 1",
+  },
+   {
+    type: "embed",
+    src: "https://youtu.be/embed/MppItgMjN0g",
+    aspectRatio: "16 / 9",
+   },
+  ],
+
+  intro: "It was so satisfying making these shapes, I had never done it before but I was able to create exactly the image I had in my mind.",  
+  text: "I was spending time with people and this is how I saw my energy in relation to them it felt like my energy pulled at theirs from top to bottom offering expansion but to them it felt like tension because they weren’t expecting to be pulled so I think i made them uncomfortable, but only very slightly, and definitely subconsciously when I left the gathering, i reflected on the minute tensions that appeared during our internactions and when I pondered on it, I saw my energy in this form."  
+ },  
 ];
 
 
