@@ -39,9 +39,10 @@ body {
 /* 3. HEADER */
 
 .site-header {
-  padding: 38px 24px 30px;
-  background: rgba(255, 250, 245, 0.92);
-  border-bottom: 2px solid #e8cbdc;
+  padding: 48px 24px 42px;
+  background: #f8eaf1;
+  border-bottom: 3px solid #e8cbdc;
+  box-shadow: 0 3px 12px rgba(184, 117, 142, 0.08);
 }
 
 .header-inner {
@@ -60,8 +61,8 @@ body {
 
 .site-title {
   display: block;
-  color: var(--pink);
-  font-size: clamp(30px, 3.5vw, 42px);
+  color: var(--dark-pink);
+  font-size: clamp(32px, 3.8vw, 46px);
   font-weight: normal;
   text-decoration: none;
   letter-spacing: 1px;
@@ -120,37 +121,6 @@ body {
   max-width: 1100px;
   margin: 0 auto;
   padding: 28px 24px 60px;
-}
-
-.feed-heading {
-  position: relative;
-  text-align: center;
-  margin: -28px 0 24px;
-  padding: 4px 0;
-  background: #f8eaf1;
-  border: none;
-  box-shadow: 0 0 0 100vmax #f8eaf1;
-  clip-path: inset(0 -100vmax);
-}
-
-.feed-heading::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  width: 100vw;
-  transform: translateX(-50%);
-  border-top: 2px solid #e8cbdc;
-  pointer-events: none;
-}
-
-.feed-heading h1 {
-  text-align: center;
-  margin: 0;
-  padding: 0;
-  font-size: 20px;
-  font-weight: normal;
-  color: var(--dark-pink);
 }
 
 /* 5. JOURNAL FEED */
@@ -291,15 +261,6 @@ body {
   .page {
     padding: 22px 12px 40px;
   }
-
-  .feed-heading {
-  margin: -22px 0 20px;
-  padding: 10px 0;
-}
-
-  .feed-heading h1 {
-  gap: 10px;
-}
 
   .entry {
     padding: 17px;
