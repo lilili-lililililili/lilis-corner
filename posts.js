@@ -202,7 +202,7 @@ details: [
   {
     date: "December 31, 2026",
     title: "A visual representation of a function of my energy",
-    song: "Home At Last – Homeshake",
+    song: "Home at Last – Homeshake",
 
     mediaItems: [
   {
