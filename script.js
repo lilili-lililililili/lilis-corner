@@ -158,10 +158,8 @@ function renderSidebar() {
     years.get(year).push(post);
   });
 
-  const latestYear = [...years.keys()].find(year => year !== "Other");
-
   sidebar.innerHTML = [...years.entries()].map(([year, yearPosts]) => `
-    <details class="sidebar-year" ${year === latestYear ? "open" : ""}>
+    <details class="sidebar-year">
       <summary>
         <span>${year}</span>
         <span class="sidebar-year-toggle"></span>
