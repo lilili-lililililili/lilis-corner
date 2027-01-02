@@ -100,14 +100,15 @@ function makeDescription(post) {
   `;
 }
 
+
 function renderPosts() {
   feed.innerHTML = [...posts].reverse().map((post, index) => `
-    <article class="entry">
+    <article class="entry" id="${post.id}">
       <div class="entry-date">${post.date || ""}</div>
 
-${post.title ? `<h3 class="entry-title">${post.title}</h3>` : ""}
+      ${post.title ? `<h3 class="entry-title">${post.title}</h3>` : ""}
 
-${post.song ? `<div class="entry-song">♫ ${post.song}</div>` : ""}
+      ${post.song ? `<div class="entry-song">♫ ${post.song}</div>` : ""}
 
       ${post.mediaItems
         ? makeCarousel(post.mediaItems, index)
@@ -115,12 +116,15 @@ ${post.song ? `<div class="entry-song">♫ ${post.song}</div>` : ""}
 
       ${makeDescription(post)}
 
+      <a class="post-link" href="#${post.id}">♡ link to this post</a>
+
       ${makeComments(post)}
     </article>
   `).join("");
 
   setupCarousels();
 }
+
 
 
 function makeComments(post) {
