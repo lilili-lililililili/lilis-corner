@@ -502,7 +502,7 @@ body {
 .post-link {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
+  gap: 5px;
   margin-top: 8px;
   padding: 3px;
   border: none;
@@ -513,14 +513,24 @@ body {
   transition: opacity 0.2s ease, color 0.2s ease;
 }
 
+.post-link-text {
+  font-family: Georgia, serif;
+  font-size: 11px;
+}
+
 .post-link svg {
-  width: 15px;
-  height: 15px;
+  width: 14px;
+  height: 14px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.7;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.post-link:hover {
+  color: var(--pink);
+  opacity: 1;
 }
 
 .post-link:hover {
