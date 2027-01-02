@@ -251,3 +251,33 @@ function setupFastComments() {
 
 renderPosts();
 setupFastComments();
+
+function setupPostLinks() {
+  document.querySelectorAll(".post-link").forEach(button => {
+    button.addEventListener("click", async () => {
+      const postId = button.dataset.postLink;
+
+      const postUrl =
+        `${window.location.origin}${window.location.pathname}#${postId}`;
+
+      const label = button.querySelector(".post-link-text");
+
+      try {
+        await navigator.clipboard.writeText(postUrl);
+
+        label.textContent = "Copied!";
+
+        setTimeout(() => {
+          label.textContent = "Copy Link";
+        }, 1500);
+
+      } catch (error) {
+        label.textContent = "Copy failed";
+
+        setTimeout(() => {
+          label.textContent = "Copy Link";
+        }, 2000);
+      }
+    });
+  });
+}
