@@ -493,3 +493,16 @@ body {
 .comments-content[hidden] {
   display: none;
 }
+
+.post-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.post-link:hover {
+  color: var(--pink);
+  text-decoration: underline;
+}
