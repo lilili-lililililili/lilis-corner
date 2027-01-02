@@ -11,6 +11,7 @@
 
 const posts = [
   {
+    id: "the-ritual",
     date: "DECEMBER 11, 2026",
     title: "The Ritual",
 
@@ -30,6 +31,7 @@ details: [
  
   },
   {
+    id: "symmetry-tool",
     date: "DECEMBER 18, 2026",
     title: "Contemplating how to make an image ꔛꔛꔛ‬ then I discovered the symmetry tool", 
     song: "Out Getting Ribs – Feeling Blew", 
@@ -82,6 +84,7 @@ details: [
     intro: ""
   },
     {
+    id: "bryce-dec-24-26",
     date: "DECEMBER 24, 2026",
     title: "Things I Made With Bryce", 
     song: "aquatic chrome dreams – Aero Audio", 
@@ -128,6 +131,7 @@ details: [
     text: "Bryce is a 30 year old 3D modeling software released in 1994. I brought my laptop to the workshop and learned how to use the Bryce simulator. One thing me and everyone else loved was how user friendly it is. Like nowadays if you want to learn 3D you gotta watch a bunch of After Effects turotials (which is soemthing I def want to do, but yeah has a learning curve for sure). I was locked in at the workshop sitting on the ground with my back hunched like a shrimp at my laptop. It was super fun, and now I get to play with it at home too. Here's the link to the simulator if anyone is interested: https://bryce.britt.sh/ ",
   },
   {
+    id: "loki-inabox",
     date: "DECEMBER 27, 2026",
     title: "Loki inabox PNG", 
     song: "VOL 8 ITEM 126 – Homeshake", 
@@ -149,6 +153,7 @@ details: [
     intro: ""
   },
   {
+    id: "christmas-cyanotypes",
     date: "DECEMBER 28, 2026",
     title: "Christmas Cyanotypes – autumn leaves", 
     song: "Behind Glass – A.G. Cook", 
@@ -200,6 +205,7 @@ details: [
     intro: ""
   },
   {
+    id: "function-of-my-energy",
     date: "December 31, 2026",
     title: "A visual representation of a function of my energy",
     song: "Home at Last – Homeshake",
@@ -221,6 +227,7 @@ details: [
   text: "I was spending time with people and this is how I saw my energy in relation to them. it felt like my energy pulled at theirs from top to bottom offering expansion but to them it felt like tension because they weren’t expecting to be pulled. so I think i made them uncomfortable, but only very slightly, and definitely subconsciously. when I left the gathering, i reflected on the minute tensions that appeared during our internactions and when I pondered on it, I saw my energy in this form."  
  },
  {
+    id: "todays-walk-jan-01-27",
     date: "Janurary 1st, 2027",
     title: "Today's Walk, and some more",
     song: "Gulp – Otto Benson",
