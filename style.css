@@ -540,94 +540,88 @@ body {
   opacity: 1;
 }
 
-/* ENTRY ARCHIVE SIDEBAR */
+/* ENTRY SIDEBAR */
 
-.entry-archive {
-  position: fixed;
-  top: 150px;
-  left: max(12px, calc((100vw - 1100px) / 2 - 152px));
-  width: min(140px, calc((100vw - 1100px) / 2 - 24px));
-  max-height: 70vh;
-  overflow-y: auto;
-  padding: 12px;
-  background: rgba(255, 250, 245, 0.85);
+.entry-sidebar {
+  position: absolute;
+  top: 180px;
+  left: 0;
+  width: 230px;
+  min-height: 100vh;
+  padding: 25px 22px;
+  background: rgba(255, 250, 245, 0.95);
   border-right: 1px solid #e8cbdc;
   z-index: 5;
 }
 
-.archive-title {
-  margin: 0 0 12px;
+.sidebar-title {
+  margin: 0 0 20px;
   color: var(--dark-pink);
-  font-size: 13px;
+  font-size: 17px;
   text-align: center;
+  white-space: nowrap;
 }
 
-/* YEARS */
-
-.archive-year {
-  margin-bottom: 10px;
+.sidebar-year {
+  margin-bottom: 12px;
 }
 
-.archive-year summary {
+.sidebar-year summary {
   display: flex;
   justify-content: space-between;
   align-items: center;
   color: var(--dark-pink);
-  font-size: 12px;
+  font-size: 14px;
   cursor: pointer;
   list-style: none;
-  padding: 4px 0;
+  padding: 6px 0;
 }
 
-.archive-year summary::-webkit-details-marker {
+.sidebar-year summary::-webkit-details-marker {
   display: none;
 }
 
-.archive-year-toggle::before {
+.sidebar-year-toggle::before {
   content: "+";
 }
 
-.archive-year[open] .archive-year-toggle::before {
+.sidebar-year[open] .sidebar-year-toggle::before {
   content: "−";
 }
 
-/* SIDEBAR POSTS */
-
-.archive-year-posts {
-  padding: 8px 0 2px 7px;
+.sidebar-year-posts {
+  padding: 10px 0 4px 10px;
   border-left: 1px dashed #e8cbdc;
-  margin-left: 3px;
+  margin-left: 4px;
 }
 
-.archive-link {
+.sidebar-link {
   display: block;
-  margin-bottom: 13px;
+  margin-bottom: 15px;
   color: var(--muted);
   text-decoration: none;
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
-.archive-date {
+.sidebar-date {
   display: block;
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.5px;
   opacity: 0.7;
 }
 
-.archive-post-title {
+.sidebar-post-title {
   display: block;
   margin-top: 3px;
-  font-size: 11px;
+  font-size: 12px;
 }
 
-.archive-link:hover {
+.sidebar-link:hover {
   color: var(--pink);
 }
 
-/* HIDE WHEN THERE ISN'T ENOUGH ROOM */
-
 @media (max-width: 1399px) {
-  .entry-archive {
+  .entry-sidebar {
     display: none;
   }
 }
