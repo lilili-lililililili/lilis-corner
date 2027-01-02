@@ -136,8 +136,44 @@ function renderPosts() {
 
   setupCarousels();
   setupPostLinks();
+  renderArchive();
 }
 
+
+function renderArchive() {
+  const archive = document.querySelector(".archive-links");
+
+  const orderedPosts = [...posts].reverse();
+  const years = new Map();
+
+  orderedPosts.forEach(post => {
+    const year = (post.date || "").match(/\d{4}/)?.[0] || "Other";
+
+    if (!years.has(year)) {
+      years.set(year, []);
+    }
+
+    years.get(year).push(post);
+  });
+
+  archive.innerHTML = [...years.entries()].map(([year, yearPosts]) => `
+    <details class="archive-year" ${year === "2027" ? "open" : ""}>
+      <summary>
+        <span>${year}</span>
+        <span class="archive-year-toggle"></span>
+      </summary>
+
+      <div class="archive-year-posts">
+        ${yearPosts.map(post => `
+          <a href="#${post.id}" class="archive-link">
+            <span class="archive-date">${post.date || ""}</span>
+            <span class="archive-post-title">${post.title || "Untitled"}</span>
+          </a>
+        `).join("")}
+      </div>
+    </details>
+  `).join("");
+}
 
 
 function makeComments(post) {
