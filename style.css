@@ -495,14 +495,30 @@ body {
 }
 
 .post-link {
-  display: inline-block;
-  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  padding: 3px;
+  border: none;
+  background: transparent;
   color: var(--muted);
-  font-size: 12px;
-  text-decoration: none;
+  opacity: 0.6;
+  cursor: pointer;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.post-link svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .post-link:hover {
   color: var(--pink);
-  text-decoration: underline;
+  opacity: 1;
 }
