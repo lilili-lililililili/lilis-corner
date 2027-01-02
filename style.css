@@ -567,7 +567,7 @@ body {
 }
 
 .sidebar-title {
-  margin: 0 0 20px;
+  margin: 0 0 4px;
   color: var(--dark-pink);
   font-size: 17px;
   text-align: center;
@@ -668,7 +668,8 @@ body {
   list-style: none;
   cursor: pointer;
   color: var(--dark-pink);
-  padding: 8px 0;
+  padding: 2px 0;
+  line-height: 0.8; 
 }
 
 .sidebar-dropdown-toggle::-webkit-details-marker {
