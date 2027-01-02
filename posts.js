@@ -219,7 +219,63 @@ details: [
 
   intro: "It was so satisfying making these shapes, I had never done it before but I was able to create exactly the image I had in my mind. The text on the image says as follows:",  
   text: "I was spending time with people and this is how I saw my energy in relation to them. it felt like my energy pulled at theirs from top to bottom offering expansion but to them it felt like tension because they weren’t expecting to be pulled. so I think i made them uncomfortable, but only very slightly, and definitely subconsciously. when I left the gathering, i reflected on the minute tensions that appeared during our internactions and when I pondered on it, I saw my energy in this form."  
- },  
+ },
+ {
+    date: "Janurary 1st, 2027",
+    title: "Today's Walk, and some more",
+    song: "Gulp – Otto Benson",
+
+    mediaItems: [
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6131.jpeg",
+    aspectRatio: "4 / 3",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6114.jpeg",
+    aspectRatio: "3 / 4",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6120.jpeg",
+    aspectRatio: "4 / 3",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6123.jpeg",
+    aspectRatio: "3 / 4",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6127.jpeg",
+    aspectRatio: "4 / 3",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6130.jpeg",
+    aspectRatio: "3 / 4",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6132.jpeg",
+    aspectRatio: "4 / 3",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6136.jpeg",
+    aspectRatio: "3 / 4",
+  },
+  {
+    type: "image",
+    src: "images/todays-walk-01.01.27/IMG_6139.jpeg",
+    aspectRatio: "4 / 3",
+  },
+ ],
+
+ text: "sleeping serum; the perfect purple. a beautiful day. hibernation season. new calender year but I'm on my own timeline., and right now I want to be more compassionate towards myself. I don't want to guilt myself into needing to optimize my mindset and my time and my life direction when I'm actually tired and cranky and moody and depleted and whatever else. Everything must come to an end. Nothing lasts forever. I want to stay in the good moments forever. I want ecstasy, I want bliss, and I want it constantly. But my body, and my emotional body, has its own agenda and I need to be kind to that. I want to speak to the part of me that always wants things to be better. What is your motivation? Where did you come from? And can we learn to live in harmony with the constraints of physical reality?",  
+ intro: "" 
+ }, 
 ];
 
 
