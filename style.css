@@ -518,6 +518,8 @@ body {
   font-size: 11px;
 }
 
+/* COPY LINK BUTTON */
+
 .post-link svg {
   width: 14px;
   height: 14px;
@@ -536,4 +538,96 @@ body {
 .post-link:hover {
   color: var(--pink);
   opacity: 1;
+}
+
+/* ENTRY ARCHIVE SIDEBAR */
+
+.entry-archive {
+  position: fixed;
+  top: 150px;
+  left: max(12px, calc((100vw - 1100px) / 2 - 152px));
+  width: min(140px, calc((100vw - 1100px) / 2 - 24px));
+  max-height: 70vh;
+  overflow-y: auto;
+  padding: 12px;
+  background: rgba(255, 250, 245, 0.85);
+  border-right: 1px solid #e8cbdc;
+  z-index: 5;
+}
+
+.archive-title {
+  margin: 0 0 12px;
+  color: var(--dark-pink);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* YEARS */
+
+.archive-year {
+  margin-bottom: 10px;
+}
+
+.archive-year summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--dark-pink);
+  font-size: 12px;
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 0;
+}
+
+.archive-year summary::-webkit-details-marker {
+  display: none;
+}
+
+.archive-year-toggle::before {
+  content: "+";
+}
+
+.archive-year[open] .archive-year-toggle::before {
+  content: "−";
+}
+
+/* SIDEBAR POSTS */
+
+.archive-year-posts {
+  padding: 8px 0 2px 7px;
+  border-left: 1px dashed #e8cbdc;
+  margin-left: 3px;
+}
+
+.archive-link {
+  display: block;
+  margin-bottom: 13px;
+  color: var(--muted);
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.archive-date {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.5px;
+  opacity: 0.7;
+}
+
+.archive-post-title {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+}
+
+.archive-link:hover {
+  color: var(--pink);
+}
+
+/* HIDE WHEN THERE ISN'T ENOUGH ROOM */
+
+@media (max-width: 1399px) {
+  .entry-archive {
+    display: none;
+  }
 }
