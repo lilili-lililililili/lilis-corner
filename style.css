@@ -690,3 +690,44 @@ body {
 .sidebar-dropdown[open] .double-down {
   transform: rotate(180deg);
 }
+
+/* HOME DROPDOWN */
+
+.sidebar-home {
+  margin: 5px 0;
+}
+
+.sidebar-home summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--dark-pink);
+  font-size: 13px;
+  cursor: pointer;
+  list-style: none;
+  padding: 5px 0;
+}
+
+.sidebar-home summary::-webkit-details-marker {
+  display: none;
+}
+
+.home-toggle::before {
+  content: "+";
+}
+
+.sidebar-home[open] .home-toggle::before {
+  content: "−";
+}
+
+.sidebar-home a {
+  display: block;
+  padding: 5px 0 8px 10px;
+  color: var(--muted);
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.sidebar-home a:hover {
+  color: var(--pink);
+}
