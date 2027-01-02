@@ -553,17 +553,23 @@ body {
 .entry-sidebar {
   grid-column: 1;
   grid-row: 1;
+
   position: sticky;
-  top: 16px;
+  top: 28px;
   align-self: start;
 
   width: 230px;
-  max-height: calc(100vh - 32px);
+  max-height: calc(100vh - 56px);
   overflow-y: auto;
+
+  margin-top: 28px;
+  margin-left: 24px;
 
   padding: 25px 22px;
   background: rgba(255, 250, 245, 0.95);
-  border-right: 1px solid #e8cbdc;
+
+  border: 1px solid #e8cbdc;
+  border-radius: 8px;
 }
 
 .sidebar-title {
