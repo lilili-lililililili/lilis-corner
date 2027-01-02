@@ -136,12 +136,14 @@ function renderPosts() {
 
   setupCarousels();
   setupPostLinks();
-  renderArchive();
+  renderSidebar();
 }
 
 
-function renderArchive() {
-  const archive = document.querySelector(".archive-links");
+function renderSidebar() {
+  const sidebar = document.querySelector(".sidebar-links");
+
+  if (!sidebar) return;
 
   const orderedPosts = [...posts].reverse();
   const years = new Map();
@@ -156,25 +158,26 @@ function renderArchive() {
     years.get(year).push(post);
   });
 
-  archive.innerHTML = [...years.entries()].map(([year, yearPosts]) => `
-    <details class="archive-year" ${year === "2027" ? "open" : ""}>
+  const latestYear = [...years.keys()].find(year => year !== "Other");
+
+  sidebar.innerHTML = [...years.entries()].map(([year, yearPosts]) => `
+    <details class="sidebar-year" ${year === latestYear ? "open" : ""}>
       <summary>
         <span>${year}</span>
-        <span class="archive-year-toggle"></span>
+        <span class="sidebar-year-toggle"></span>
       </summary>
 
-      <div class="archive-year-posts">
+      <div class="sidebar-year-posts">
         ${yearPosts.map(post => `
-          <a href="#${post.id}" class="archive-link">
-            <span class="archive-date">${post.date || ""}</span>
-            <span class="archive-post-title">${post.title || "Untitled"}</span>
+          <a href="#${post.id}" class="sidebar-link">
+            <span class="sidebar-date">${post.date || ""}</span>
+            <span class="sidebar-post-title">${post.title || "Untitled"}</span>
           </a>
         `).join("")}
       </div>
     </details>
   `).join("");
 }
-
 
 function makeComments(post) {
   const postId = [post.date, post.title]
