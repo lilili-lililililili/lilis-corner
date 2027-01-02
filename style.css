@@ -116,7 +116,15 @@ body {
 
 /* 4. MAIN CONTENT */
 
+.content-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1100px) minmax(0, 1fr);
+  align-items: start;
+}
+
 .page {
+  grid-column: 2;
+  grid-row: 1; 
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
@@ -645,5 +653,9 @@ body {
 @media (max-width: 1559px) {
   .entry-sidebar {
     display: none;
+  }
+
+  .content-layout {
+    display: block;
   }
 }
