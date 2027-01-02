@@ -659,3 +659,33 @@ body {
     display: block;
   }
 }
+
+/* SIDEBAR DROPDOWN ARROWS */
+
+.sidebar-dropdown-toggle {
+  display: block;
+  text-align: center;
+  list-style: none;
+  cursor: pointer;
+  color: var(--dark-pink);
+  padding: 8px 0;
+}
+
+.sidebar-dropdown-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.double-down {
+  display: inline-block;
+  font-size: 25px;
+  line-height: 10px;
+  text-align: center;
+  opacity: 0.75;
+  transition: transform 0.2s ease;
+}
+
+/* Flip arrows upwards when opened */
+
+.sidebar-dropdown[open] .double-down {
+  transform: rotate(180deg);
+}
